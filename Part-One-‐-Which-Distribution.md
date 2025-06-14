@@ -1,4 +1,4 @@
-# How to piss off everyone without trying.
+# How to piss off everyone without trying. Tell them your distribution is the best.
 
 This is not a debate. This is what I did. My journey and what got me to this point. You may think I'm an idiot, I choose wrong or you have a better way. Constructive criticism is great! Hint's and tips are welcomed but remember what I said about c**ts.... Don't be one.
 
