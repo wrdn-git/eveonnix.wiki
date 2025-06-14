@@ -1,6 +1,6 @@
 # The loaded question.
 
-This is not a debate. This is what I did. My journey and what got me to this point. You may think I'm an idiot, I choose wrong or you have a better way. Constructive criticism is great! Hint's and tips are welcomed but remember what I said about c**ts in the prologue... Don't be one.
+This is not a debate. This is what I did. My journey and what got me to this point. You may think I'm an idiot, I choose wrong or you have a better way. Constructive criticism is great! Hint's and tips are welcomed but remember what I said about @#$%s in the prologue... Don't be one.
 
 I got to what worked for me after a few easy steps. I might have chosen different if I didn't find the communities I did and when I did and still got to a working system. I might even try something else... (I really want to run Hyprland)
 
