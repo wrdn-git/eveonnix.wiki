@@ -2,13 +2,15 @@
 
 ## I use Arch btw...
 
-The first step is to pick a distribution. This can make or break an experience. I have run server/vm nix variants for years except for that one time back in '94 where I was given a set of Slackware CDs and thought I'd become the next Kevin Mitnick.
+I tried Mint... nothing worked.
+I tired Ubuntu... some things worked... but not well.
 
-Set a goal...
+I went back to Windows 11 and put up with the hitching. But I read and I watched YouTube. 
 
-Mine was to run EVE.
+And $%!@# PewDiePie drops this: https://www.youtube.com/watch?v=pVI_smLgTY0
 
-I tried Mint...nothing worked.
-I tired Ubuntu... some things worked...but not well.
+If he can do it so can I. And here is where I was reminded of Arch. So I went looking and found this guy [Matts Creative](https://www.youtube.com/@Mattscreative) and specifically [The Ultimate Guide to Arch Linux Gaming/Content creation for Beginners | part 1](https://www.youtube.com/watch?v=xTqOKMJdP5c).
 
-I went back to Windows and put up with the hitching
+I fired up a VM, worked through his tutorial and things worked. Being the n
+
+
