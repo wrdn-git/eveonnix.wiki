@@ -2,7 +2,9 @@
 
 I did most of my trail and error on real hardware and not on a Virtual Machine (VM) because I am lucky enough to have a separate work laptop and a locked in method of backing up and restoring files and games that switching between an operating system takes me under an hour from wipe to multi boxing with comms.
 
-I do not recommend doing this until your comfortable with the installation process and you have **BACKED UP**. _Caveat emptor_
+I do not recommend doing this until your comfortable with the installation process and you have **BACKED UP**. 
+
+_Caveat emptor_
 
 ## I use Arch btw...
 
