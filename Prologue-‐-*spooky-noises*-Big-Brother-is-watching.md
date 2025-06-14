@@ -2,11 +2,11 @@
 
 PC Specs (Pre boom)
 
-AMD 5950X
-MSI 3090
-64Gig RAM
-NVME Storage
-Windows 11 Pro
+* AMD 5950X
+* MSI 3090
+* 64Gig RAM
+* NVME Storage
+* Windows 11 Pro
 
 ...and everything worked fine. I could multi box 8 characters on high without any real degradation in performance. I'd have YouTube running on another screen, discord and mumble. Life was good.
 
