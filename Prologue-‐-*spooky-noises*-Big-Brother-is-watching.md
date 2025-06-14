@@ -4,7 +4,7 @@ Disclaimer. I have history with making computers and electronics do what I need 
 
 I have run server nix variants for years but not a Windowing sytem except for that one time back in '94 where I was given a set of Slackware CDs and thought I'd become the next Kevin Mitnick. X11 wasn't even a teenager and it was fun to get it working. But dev builds of Windows 95 were available and damn that was the shizz. 
 
-##Why?
+## Why?
 
 Windows is now a service. You are the product. Does this sound like a conspiracy theory? Well yes. BUT that's not the bit I care about. I pay a lot of money for expensive computer hardware and I am extremely lucky that I can. But the enshitification of Windows has meant that more of that hardware is being used to service a business model (Ads, telemetry and software I don't want) that it has annoyed me enough to look for alternatives.
 
@@ -12,7 +12,7 @@ I am an EVE Online player. I love the game, I love the people and I love the pre
 
 I say c**t a lot. I'm Australian....it's a term of affection.
 
-##Triggered!
+## Triggered!
 
 PC Specs (Pre boom)
 
