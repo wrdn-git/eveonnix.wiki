@@ -1,9 +1,10 @@
 # How to piss off everyone without trying.
 
-This is not a debate. This is what I did, my journey and what I use. You may think I'm an idiot, I chose wrong or you have a better way. Constructive criticism is great! Hint's and tips are welcomed but remember what I said about c**ts.... Don't be one.
+This is not a debate. This is what I did. My journey and what got me to this point. You may think I'm an idiot, I choose wrong or you have a better way. Constructive criticism is great! Hint's and tips are welcomed but remember what I said about c**ts.... Don't be one.
+
+What I use works for me at this point in time. If it works for you too that is awesome. If you want to do it a different way, let's learn together but we all might walk a very different road and still have a great experience.
 
 ## I use Arch btw...
-
 
 TLDR
 
