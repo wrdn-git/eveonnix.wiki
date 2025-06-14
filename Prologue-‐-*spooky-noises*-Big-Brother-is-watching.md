@@ -1,6 +1,6 @@
 # Welcome...you mad bastard.
 
-Disclaimer. I have history with making computers and electronics do what I need them to do. I see them as a tool and entertainment. I am not new to this. But it is not scary and it can be fun experience learning. There are a lot of people out there that want to help. There are also some right c**ts. Hell even groups of c**ts on various parts of the internet. If you find them, ignore and move on.
+Disclaimer. I have history with making computers and electronics do what I need them to do. I see them as a tool and entertainment. I am not new to this. But it is not scary and it can be fun experience learning. There are a lot of people out there that want to help. There are also some right @#$%. Hell even groups of @#$%s on various parts of the internet. If you find them, ignore and move on.
 
 I have run server nix variants for years but not a Windowing sytem except for that one time back in '94 where I was given a set of Slackware CDs and thought I'd become the next Kevin Mitnick. X11 wasn't even a teenager and it was fun to get it working. But dev builds of Windows 95 were available and damn that was the shizz. 
 
@@ -8,9 +8,7 @@ I have run server nix variants for years but not a Windowing sytem except for th
 
 Windows is now a service. You are the product. Does this sound like a conspiracy theory? Well yes. BUT that's not the bit I care about. I pay a lot of money for expensive computer hardware and I am extremely lucky that I can. But the enshitification of Windows has meant that more of that hardware is being used to service a business model (Ads, telemetry and software I don't want) that it has annoyed me enough to look for alternatives.
 
-I am also an EVE Online player. I love the game, I love the people and I love the premise. I play other games too. DayZ is another that during lock down I ran servers in the UK for a couple of years. It was fun! Until they got popularish and suddenly it wasn't a rag tag bunch of regulars, but a bunch of c**ts making demands...
-
-I say c**t a lot. I'm Australian....it's a term of affection.
+I am also an EVE Online player. I love the game, I love the people and I love the premise. I play other games too. DayZ is another that during lock down I ran servers in the UK for a couple of years. It was fun! Until they got popularish and suddenly it wasn't a rag tag bunch of regulars, but a bunch of @#$%s making demands...
 
 ## Triggered!
 
