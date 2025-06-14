@@ -24,7 +24,7 @@ I went back to Windows 11 and put up with the hitching. But I read and I watched
 
 ## Reinvigorated
 
-And $%!@# PewDiePie drops this: [I installed Linux (so should you)](https://www.youtube.com/watch?v=pVI_smLgTY0)https://www.youtube.com/watch?v=pVI_smLgTY0
+And $%!@# PewDiePie drops this: [I installed Linux (so should you)](https://www.youtube.com/watch?v=pVI_smLgTY0)
 
 If he can do it so can I. And here is where I was reminded of Arch. So I went looking and found this guy [Matts Creative](https://www.youtube.com/@Mattscreative) and specifically [The Ultimate Guide to Arch Linux Gaming/Content creation for Beginners | part 1](https://www.youtube.com/watch?v=xTqOKMJdP5c).
 
