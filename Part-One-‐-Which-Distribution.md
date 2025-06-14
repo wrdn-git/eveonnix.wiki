@@ -10,7 +10,7 @@ Window Manager: Plasma KDE on Wayland - This gets chosen during setup.
 
 ## Testing
 
-I did most of my trial and error on real hardware and not on a Virtual Machine (VM) as I am lucky enough to have a separate work laptop and a locked in method of backing up and restoring files and game settings that switching between an operating system takes me under an hour from wipe to multi boxing with comms.
+I did most of my trial and error on real hardware and not on a Virtual Machine (VM) as I am lucky enough to have a separate work laptop and a locked in method of backing up and restoring files, game settings and switching between an operating system takes me under an hour from wipe to multi boxing with comms.
 
 I do not recommend doing this until your comfortable with the installation process and you have **BACKED UP**. 
 
