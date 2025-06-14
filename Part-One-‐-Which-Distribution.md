@@ -5,6 +5,7 @@
 TLDR
 
 Distribution: [CachyOS - Arch Based](https://cachyos.org/)
+
 Window Manager: Plasma KDE on Wayland - This gets chosen during setup.
 
 ## Testing
